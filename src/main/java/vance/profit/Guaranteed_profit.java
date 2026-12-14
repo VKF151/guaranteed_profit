@@ -106,7 +106,7 @@ public class Guaranteed_profit implements ModInitializer {
                     originalItem.set(ModComponents.TRANSFORMABLE_ENCHANTS, enchantsList);
 
 					world.playSound(null, playerEntity.blockPosition(),
-							SoundEvents.AMETHYST_CLUSTER_BREAK, SoundSource.PLAYERS,
+							SoundEvents.AMETHYST_CLUSTER.breakSound().get(), SoundSource.PLAYERS,
 							0.35f, 1.0f);
 			}
 			return InteractionResult.PASS;
@@ -136,7 +136,7 @@ public class Guaranteed_profit implements ModInitializer {
 				originalItem.set(ModComponents.TRANSFORMABLE_ENCHANTS, enchantsList);
 
 				level.playSound(null, player.blockPosition(),
-						SoundEvents.AMETHYST_CLUSTER_BREAK, SoundSource.PLAYERS,
+						SoundEvents.AMETHYST_CLUSTER.breakSound().get(), SoundSource.PLAYERS,
 						0.35f, 1.0f);
 
 			}
